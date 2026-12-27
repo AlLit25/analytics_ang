@@ -7,10 +7,10 @@
   <form (ngSubmit)="onSubmit()" class="add-tx-form">
     <div class="date-inputs">
       <div class="date-group">
-        <label>Дата</label>
+<!--        <label>Дата</label>-->
         <input #dateInput
                type="date"
-               class="input-default"
+               class="input-date-transaction"
                name="date"
                [(ngModel)]="date"
                (click)="dateInput.showPicker()">

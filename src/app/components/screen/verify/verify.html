@@ -80,10 +80,10 @@
     </form>
     <div class="add-tx-form">
       <div>
-        <label>Актуальний баланс: {{ formatNumber(getUahBalanceActual()) }} UAH</label>
+        <label>Збережений баланс: {{ formatNumber(getUahBalanceActual()) }} UAH</label>
       </div>
       <div>
-        <label>Збережений баланс: {{ formatNumber(uahBalanceDB()) }} UAH</label>
+        <label>Актуальний баланс: {{ formatNumber(uahBalanceDB()) }} UAH</label>
       </div>
       <div>
         <label><b>Різниця: </b> {{ formatNumber(uahBalanceDB() - getUahBalanceActual()) }} UAH</label>
